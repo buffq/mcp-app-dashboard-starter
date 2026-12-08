@@ -5,6 +5,7 @@
 [![CI](https://github.com/buffq/mcp-app-dashboard-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/buffq/mcp-app-dashboard-starter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
+[![Glama MCP Server](https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter/badges/score.svg)](https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter)
 
 A **zero-framework** (no React, no Vue, no Tailwind), production-ready **MCP App (`SEP-1865`)** starter template that bundles into a single self-contained HTML UI and a standalone Node.js stdio MCP server.
 
@@ -219,6 +220,17 @@ mcp-app-dashboard-starter/
 ├── README.md
 └── README_CN.md
 ```
+
+## Glama MCP Server Listing
+
+`mcp-app-dashboard-starter` is listed in the [Glama MCP Server Directory](https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter):
+
+<a href="https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter/badge" alt="mcp-app-dashboard-starter MCP server" />
+</a>
+
+- Browse the SEP-1865 tool and resource definitions and check the quality score on [Glama](https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter)
+- Test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## License
 
