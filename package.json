@@ -1,0 +1,41 @@
+{
+  "name": "mcp-app-dashboard-starter",
+  "version": "1.0.0",
+  "description": "Zero-framework, single-file MCP App (SEP-1865) telemetry dashboard starter for Antigravity, Claude Desktop, and any MCP App host.",
+  "type": "module",
+  "license": "MIT",
+  "author": "buffq",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/buffq/mcp-app-dashboard-starter.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-app",
+    "sep-1865",
+    "modelcontextprotocol",
+    "ext-apps",
+    "antigravity",
+    "claude-desktop",
+    "dashboard",
+    "starter-template",
+    "esbuild"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --test tests/mcp-app.test.js",
+    "test:only": "node --test tests/mcp-app.test.js",
+    "start": "node dist/mcp-app-dashboard/server/index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
