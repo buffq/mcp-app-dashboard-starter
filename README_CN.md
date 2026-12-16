@@ -5,6 +5,8 @@
 [![CI](https://github.com/buffq/mcp-app-dashboard-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/buffq/mcp-app-dashboard-starter/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-mcp-app-dashboard-starter-38992fd3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-mcp-app-dashboard-starter-38992fd3)
+
 
 一个**零前端框架**（无 React / Vue / Tailwind）、生产就绪的 **MCP App (`SEP-1865`)** 开源启动模板，通过 `esbuild` 打包为单个自包含 HTML 视图与独立 Node.js stdio MCP 服务端。
 
