@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![Glama MCP Server](https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter/badges/score.svg)](https://glama.ai/mcp/servers/buffq/mcp-app-dashboard-starter)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-mcp-app-dashboard-starter-38992fd3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-mcp-app-dashboard-starter-38992fd3)
+
 
 A **zero-framework** (no React, no Vue, no Tailwind), production-ready **MCP App (`SEP-1865`)** starter template that bundles into a single self-contained HTML UI and a standalone Node.js stdio MCP server.
 
